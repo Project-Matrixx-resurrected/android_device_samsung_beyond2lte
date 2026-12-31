@@ -1,5 +1,5 @@
 #
-# Copyright (C) 2021 The infinityOS Project
+# Copyright (C) 2021 The LineageOS Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -15,9 +15,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/infinity_beyond2lte.mk
+    $(LOCAL_DIR)/matrixx_beyond2lte.mk
 
 COMMON_LUNCH_CHOICES := \
-    infinity_beyond2lte-eng \
-    infinity_beyond2lte-user \
-    infinity_beyond2lte-userdebug
+    matrixx_beyond2lte-eng \
+    matrixx_beyond2lte-user \
+    matrixx_beyond2lte-userdebug
